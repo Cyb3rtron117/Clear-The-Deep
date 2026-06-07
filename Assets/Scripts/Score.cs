@@ -28,7 +28,7 @@ public class Score : MonoBehaviour
     }
 
     // Update is called once per frame
-    void Update()
+    void FixedUpdate()
     {
         scoreText.SetText("Points: " + _score + "\n" + "Barrel count:" + _count + "/20"); //sets the text in the textbox to the players score and scrap count
         totalScore = _score; //sets that public variable to the player's score

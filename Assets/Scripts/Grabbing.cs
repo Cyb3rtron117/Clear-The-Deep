@@ -33,6 +33,7 @@ public class Grabbing : MonoBehaviour
     void Start()
     {
         heldTime = maxHoldTime;
+        holdCollider.enabled = false;
     }
 
     // Update is called once per frame
@@ -47,7 +48,7 @@ public class Grabbing : MonoBehaviour
             grabbedObj = GetClosestCollider((detectObj.localScale.x / 2));
         }
 
-        if (playerInputSys.Player.Grab.IsPressed() && grabbedObj != null)
+        if (grabbedObj != null)
         {
             if (grabbedObj.transform.parent != holdPos.transform)
             {
@@ -58,17 +59,19 @@ public class Grabbing : MonoBehaviour
 
             }
             grabbedObj.transform.localPosition = Vector3.zero;
-
-            if (heldTime > 0)
+            if (!Pause.IsPaused)
             {
-                heldTime -= Time.fixedDeltaTime;
-            }
-            else
-            {
-                ReleaseItem(false);
+                if (heldTime > 0)
+                {
+                    heldTime -= Time.fixedDeltaTime;
+                }
+                else
+                {
+                    ReleaseItem(false);
+                }
             }
         }
-        if (playerInputSys.Player.Grab.WasReleasedThisFrame() && grabbedObj != null)
+        if (playerInputSys.Player.Grab.WasReleasedThisFrame() && grabbedObj != null && !Pause.IsPaused)
         {
             ReleaseItem(false);
         }

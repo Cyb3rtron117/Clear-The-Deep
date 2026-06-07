@@ -33,7 +33,7 @@ public class Tutorialitem : MonoBehaviour
         {
             print("collided");            
 
-            collision.gameObject.GetComponent<Score>().AddScore(value, 10);
+            collision.gameObject.GetComponent<Score>().AddScore(value, barrelAmt);
             myText.SetActive(false);
             if (transform.parent != null) //if the player is holding the barrel
             {

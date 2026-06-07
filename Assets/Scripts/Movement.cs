@@ -16,7 +16,7 @@ public class Movement : MonoBehaviour
     public ParticleSystem bubbles;
 
     public Image boostBar; //For the UI
-    
+    public static bool FreezePlayer = false;
 
     void Awake()
     {
@@ -45,42 +45,49 @@ public class Movement : MonoBehaviour
 
 
         Vector2 playerInput = playerInputSys.Player.Move.ReadValue<Vector2>();
-        rb.linearVelocity = playerInput * movementSpeed;
-
-        if (playerInput.x != 0)
+        if (!Pause.IsPaused && !FreezePlayer)
         {
-            if (!bubbles.isPlaying)
+            rb.linearVelocity = playerInput * movementSpeed;
+
+            if (playerInput.x != 0)
             {
-                bubbles.Play();
+                if (!bubbles.isPlaying)
+                {
+                    bubbles.Play();
+                }
+                if (playerInput.x < 0)
+                {
+                    transform.rotation = Quaternion.Euler(0f, 180f, 0f); //rotates the player left or right based on input
+                }
+                else if (playerInput.x > 0)
+                {
+                    transform.rotation = Quaternion.Euler(0f, 0f, 0f);
+                }
             }
-            if (playerInput.x < 0)
+            else
             {
-                transform.rotation = Quaternion.Euler(0f, 180f, 0f); //rotates the player left or right based on input
+                if (bubbles.isPlaying)
+                {
+                    bubbles.Stop();
+                }
             }
-            else if (playerInput.x > 0)
+
+            if (playerInputSys.Player.Sprint.IsPressed())
             {
-                transform.rotation = Quaternion.Euler(0f, 0f, 0f);
+                Boost();
+            }
+            else
+            {
+                movementSpeed = 8;
+            }
+            if (!playerInputSys.Player.Sprint.IsPressed() && boostTime < maxBoostTime) //slowly recharges the boost if the player is not pressing boost
+            {
+                boostTime += Time.fixedDeltaTime;
             }
         }
         else
         {
-            if (bubbles.isPlaying)
-            {
-                bubbles.Stop();
-            }
-        }
-
-        if (playerInputSys.Player.Sprint.IsPressed())
-        {
-            Boost();
-        }
-        else
-        {
-            movementSpeed = 8;
-        }
-        if (!playerInputSys.Player.Sprint.IsPressed() && boostTime < maxBoostTime) //slowly recharges the boost if the player is not pressing boost
-        {
-            boostTime += Time.fixedDeltaTime;
+            rb.linearVelocity = Vector2.zero;
         }
     }
 

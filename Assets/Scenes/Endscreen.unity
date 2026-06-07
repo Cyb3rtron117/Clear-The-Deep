@@ -269,7 +269,7 @@ PrefabInstance:
     - target: {fileID: 3246020287883940464, guid: 61a10b840b6cd764e9a3f79f96b3e7ad, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: 1569769356, guid: b1ced8bb34934574f95b31ca2647cd22, type: 3}
+      objectReference: {fileID: -1351201855, guid: b1ced8bb34934574f95b31ca2647cd22, type: 3}
     - target: {fileID: 3261345068129706480, guid: 61a10b840b6cd764e9a3f79f96b3e7ad, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
@@ -292,19 +292,19 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3261345068129706480, guid: 61a10b840b6cd764e9a3f79f96b3e7ad, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 0.00000058114523
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 3261345068129706480, guid: 61a10b840b6cd764e9a3f79f96b3e7ad, type: 3}
       propertyPath: m_LocalRotation.x
-      value: -0
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3261345068129706480, guid: 61a10b840b6cd764e9a3f79f96b3e7ad, type: 3}
       propertyPath: m_LocalRotation.y
-      value: -0
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3261345068129706480, guid: 61a10b840b6cd764e9a3f79f96b3e7ad, type: 3}
       propertyPath: m_LocalRotation.z
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3261345068129706480, guid: 61a10b840b6cd764e9a3f79f96b3e7ad, type: 3}
       propertyPath: m_AnchoredPosition.x
@@ -316,7 +316,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3261345068129706480, guid: 61a10b840b6cd764e9a3f79f96b3e7ad, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
-      value: 180
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5563967150383201676, guid: 61a10b840b6cd764e9a3f79f96b3e7ad, type: 3}
       propertyPath: m_Name
@@ -353,15 +353,15 @@ PrefabInstance:
     - target: {fileID: 7633912033202061045, guid: 61a10b840b6cd764e9a3f79f96b3e7ad, type: 3}
       propertyPath: m_SpriteState.m_PressedSprite
       value: 
-      objectReference: {fileID: -826074895, guid: b1ced8bb34934574f95b31ca2647cd22, type: 3}
+      objectReference: {fileID: 1665553891, guid: 70ec895eaccff4e43b78a39d797fde64, type: 3}
     - target: {fileID: 7633912033202061045, guid: 61a10b840b6cd764e9a3f79f96b3e7ad, type: 3}
       propertyPath: m_SpriteState.m_SelectedSprite
       value: 
-      objectReference: {fileID: 1511194844, guid: 70ec895eaccff4e43b78a39d797fde64, type: 3}
+      objectReference: {fileID: -884516321, guid: 70ec895eaccff4e43b78a39d797fde64, type: 3}
     - target: {fileID: 7633912033202061045, guid: 61a10b840b6cd764e9a3f79f96b3e7ad, type: 3}
       propertyPath: m_SpriteState.m_HighlightedSprite
       value: 
-      objectReference: {fileID: -826074895, guid: b1ced8bb34934574f95b31ca2647cd22, type: 3}
+      objectReference: {fileID: -884516321, guid: 70ec895eaccff4e43b78a39d797fde64, type: 3}
     - target: {fileID: 8035473340512202683, guid: 61a10b840b6cd764e9a3f79f96b3e7ad, type: 3}
       propertyPath: m_ScaleFactor
       value: 1.25
@@ -547,9 +547,9 @@ MonoBehaviour:
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
   m_SpriteState:
-    m_HighlightedSprite: {fileID: 191161209, guid: b1ced8bb34934574f95b31ca2647cd22, type: 3}
-    m_PressedSprite: {fileID: 191161209, guid: b1ced8bb34934574f95b31ca2647cd22, type: 3}
-    m_SelectedSprite: {fileID: -1657165770, guid: 70ec895eaccff4e43b78a39d797fde64, type: 3}
+    m_HighlightedSprite: {fileID: 349912526, guid: 70ec895eaccff4e43b78a39d797fde64, type: 3}
+    m_PressedSprite: {fileID: 44599182, guid: 70ec895eaccff4e43b78a39d797fde64, type: 3}
+    m_SelectedSprite: {fileID: 349912526, guid: 70ec895eaccff4e43b78a39d797fde64, type: 3}
     m_DisabledSprite: {fileID: 0}
   m_AnimationTriggers:
     m_NormalTrigger: Normal
@@ -594,7 +594,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 1001749831, guid: b1ced8bb34934574f95b31ca2647cd22, type: 3}
+  m_Sprite: {fileID: -618082865, guid: b1ced8bb34934574f95b31ca2647cd22, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -6365,17 +6365,17 @@ MonoBehaviour:
   m_MoveRepeatDelay: 0.5
   m_MoveRepeatRate: 0.1
   m_XRTrackingOrigin: {fileID: 0}
-  m_ActionsAsset: {fileID: -944628639613478452, guid: ca9f5fa95ffab41fb9a615ab714db018, type: 3}
-  m_PointAction: {fileID: -1654692200621890270, guid: ca9f5fa95ffab41fb9a615ab714db018, type: 3}
-  m_MoveAction: {fileID: -8784545083839296357, guid: ca9f5fa95ffab41fb9a615ab714db018, type: 3}
-  m_SubmitAction: {fileID: 392368643174621059, guid: ca9f5fa95ffab41fb9a615ab714db018, type: 3}
-  m_CancelAction: {fileID: 7727032971491509709, guid: ca9f5fa95ffab41fb9a615ab714db018, type: 3}
-  m_LeftClickAction: {fileID: 3001919216989983466, guid: ca9f5fa95ffab41fb9a615ab714db018, type: 3}
-  m_MiddleClickAction: {fileID: -2185481485913320682, guid: ca9f5fa95ffab41fb9a615ab714db018, type: 3}
-  m_RightClickAction: {fileID: -4090225696740746782, guid: ca9f5fa95ffab41fb9a615ab714db018, type: 3}
-  m_ScrollWheelAction: {fileID: 6240969308177333660, guid: ca9f5fa95ffab41fb9a615ab714db018, type: 3}
-  m_TrackedDevicePositionAction: {fileID: 6564999863303420839, guid: ca9f5fa95ffab41fb9a615ab714db018, type: 3}
-  m_TrackedDeviceOrientationAction: {fileID: 7970375526676320489, guid: ca9f5fa95ffab41fb9a615ab714db018, type: 3}
+  m_ActionsAsset: {fileID: -944628639613478452, guid: fdda2c357f3d3c844aef5d1cdf677122, type: 3}
+  m_PointAction: {fileID: -1654692200621890270, guid: fdda2c357f3d3c844aef5d1cdf677122, type: 3}
+  m_MoveAction: {fileID: -8784545083839296357, guid: fdda2c357f3d3c844aef5d1cdf677122, type: 3}
+  m_SubmitAction: {fileID: 392368643174621059, guid: fdda2c357f3d3c844aef5d1cdf677122, type: 3}
+  m_CancelAction: {fileID: 7727032971491509709, guid: fdda2c357f3d3c844aef5d1cdf677122, type: 3}
+  m_LeftClickAction: {fileID: 3001919216989983466, guid: fdda2c357f3d3c844aef5d1cdf677122, type: 3}
+  m_MiddleClickAction: {fileID: -2185481485913320682, guid: fdda2c357f3d3c844aef5d1cdf677122, type: 3}
+  m_RightClickAction: {fileID: -4090225696740746782, guid: fdda2c357f3d3c844aef5d1cdf677122, type: 3}
+  m_ScrollWheelAction: {fileID: 6240969308177333660, guid: fdda2c357f3d3c844aef5d1cdf677122, type: 3}
+  m_TrackedDevicePositionAction: {fileID: 6564999863303420839, guid: fdda2c357f3d3c844aef5d1cdf677122, type: 3}
+  m_TrackedDeviceOrientationAction: {fileID: 7970375526676320489, guid: fdda2c357f3d3c844aef5d1cdf677122, type: 3}
   m_DeselectOnBackgroundClick: 0
   m_PointerBehavior: 0
   m_CursorLockBehavior: 0
@@ -8146,7 +8146,7 @@ Tilemap:
       - {fileID: -721054688, guid: 1e5b8a56d6ab6fa4e93d9a12274a7c76, type: 3}
       - {fileID: 1949367607, guid: 1e5b8a56d6ab6fa4e93d9a12274a7c76, type: 3}
       - {fileID: -725690066, guid: 1e5b8a56d6ab6fa4e93d9a12274a7c76, type: 3}
-      m_AnimationSpeed: 5.0000005
+      m_AnimationSpeed: 5
       m_AnimationTimeOffset: 0
       m_Flags: 0
   - first: {x: -3, y: -4, z: 0}
@@ -8356,7 +8356,7 @@ Tilemap:
       - {fileID: -603940463, guid: 1e5b8a56d6ab6fa4e93d9a12274a7c76, type: 3}
       - {fileID: 1307456546, guid: 1e5b8a56d6ab6fa4e93d9a12274a7c76, type: 3}
       - {fileID: 172691088, guid: 1e5b8a56d6ab6fa4e93d9a12274a7c76, type: 3}
-      m_AnimationSpeed: 5
+      m_AnimationSpeed: 5.0000005
       m_AnimationTimeOffset: 0
       m_Flags: 0
   - first: {x: -7, y: -2, z: 0}
@@ -8476,7 +8476,7 @@ Tilemap:
       - {fileID: -603940463, guid: 1e5b8a56d6ab6fa4e93d9a12274a7c76, type: 3}
       - {fileID: 1307456546, guid: 1e5b8a56d6ab6fa4e93d9a12274a7c76, type: 3}
       - {fileID: 172691088, guid: 1e5b8a56d6ab6fa4e93d9a12274a7c76, type: 3}
-      m_AnimationSpeed: 5.0000005
+      m_AnimationSpeed: 5
       m_AnimationTimeOffset: 0
       m_Flags: 0
   - first: {x: 1, y: -2, z: 0}
@@ -8956,7 +8956,7 @@ Tilemap:
       - {fileID: -1141027423, guid: 1e5b8a56d6ab6fa4e93d9a12274a7c76, type: 3}
       - {fileID: -1732223252, guid: 1e5b8a56d6ab6fa4e93d9a12274a7c76, type: 3}
       - {fileID: 1453287909, guid: 1e5b8a56d6ab6fa4e93d9a12274a7c76, type: 3}
-      m_AnimationSpeed: 10.000001
+      m_AnimationSpeed: 10
       m_AnimationTimeOffset: 0
       m_Flags: 0
   - first: {x: -3, y: 2, z: 0}
@@ -9091,7 +9091,7 @@ Tilemap:
       - {fileID: -1141027423, guid: 1e5b8a56d6ab6fa4e93d9a12274a7c76, type: 3}
       - {fileID: -1732223252, guid: 1e5b8a56d6ab6fa4e93d9a12274a7c76, type: 3}
       - {fileID: 1453287909, guid: 1e5b8a56d6ab6fa4e93d9a12274a7c76, type: 3}
-      m_AnimationSpeed: 10
+      m_AnimationSpeed: 10.000001
       m_AnimationTimeOffset: 0
       m_Flags: 0
   - first: {x: 6, y: 2, z: 0}
@@ -9121,7 +9121,7 @@ Tilemap:
       - {fileID: -1141027423, guid: 1e5b8a56d6ab6fa4e93d9a12274a7c76, type: 3}
       - {fileID: -1732223252, guid: 1e5b8a56d6ab6fa4e93d9a12274a7c76, type: 3}
       - {fileID: 1453287909, guid: 1e5b8a56d6ab6fa4e93d9a12274a7c76, type: 3}
-      m_AnimationSpeed: 10
+      m_AnimationSpeed: 10.000001
       m_AnimationTimeOffset: 0
       m_Flags: 0
   - first: {x: 8, y: 2, z: 0}
@@ -9136,7 +9136,7 @@ Tilemap:
       - {fileID: -1141027423, guid: 1e5b8a56d6ab6fa4e93d9a12274a7c76, type: 3}
       - {fileID: -1732223252, guid: 1e5b8a56d6ab6fa4e93d9a12274a7c76, type: 3}
       - {fileID: 1453287909, guid: 1e5b8a56d6ab6fa4e93d9a12274a7c76, type: 3}
-      m_AnimationSpeed: 10
+      m_AnimationSpeed: 10.000001
       m_AnimationTimeOffset: 0
       m_Flags: 0
   m_TileAssetArray:

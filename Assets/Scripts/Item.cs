@@ -17,6 +17,7 @@ public class Item : MonoBehaviour
     void Start()
     {
         Player = GameObject.FindGameObjectWithTag("Player");
+        value = Random.Range(1, 4);
         switch (value) //switch to check the 3 different cases
         {
             case 1: //if it has a value of 1, it will have a grey colour and a gravity scale of 1 (light)

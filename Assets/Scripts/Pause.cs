@@ -10,6 +10,8 @@ public class Pause : MonoBehaviour
     public GameObject pauseMenuUI;
     public GameObject Player;
 
+    private Vector2 gravValue;
+
     void Awake()
     {
         playerInputSys = new PlayerInputSystem(); //initialising the input system
@@ -27,15 +29,16 @@ public class Pause : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        
+        gravValue = Physics2D.gravity;
+        IsPaused = false;
     }
 
     // Update is called once per frame
-    void Update()
+    void FixedUpdate()
     {
         if(playerInputSys.Player.Pause.WasPressedThisFrame())
         {
-            if(IsPaused == false)
+            if(!IsPaused)
             {
                 print("paused");
                 PauseGame();
@@ -52,22 +55,21 @@ public class Pause : MonoBehaviour
     public void PauseGame()
     {
         pauseMenuUI.SetActive(true);
-        Time.timeScale = 0f;
+        Physics2D.gravity = Vector2.zero;
         IsPaused = true;
-        Player.GetComponent<Movement>().enabled = false;
     }
 
     public void ResumeGame()
     {
         pauseMenuUI.SetActive(false);
-        Time.timeScale = 1f;
+        Physics2D.gravity = gravValue;
         IsPaused = false;
-        Player.GetComponent<Movement>().enabled = true;
+
     }
 
     public void HideMenu()
     {
-        Time.timeScale = 1f;
+        Physics2D.gravity = gravValue;
         pauseMenuUI.SetActive(false);
     }
 }

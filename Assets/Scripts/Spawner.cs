@@ -22,7 +22,7 @@ public class Spawner : MonoBehaviour
     }
 
     // Update is called once per frame
-    void Update()
+    void FixedUpdate()
     {
         if (reroll) //if the player presses the reroll, it runs the spawning again. Its basically a button in the inspector. For debugging
         {

@@ -19,25 +19,25 @@ public class PulseEffect : MonoBehaviour
 
         if (set_highlight)
         {
-            gameObject.GetComponent<Movement>().enabled = false;
+            Movement.FreezePlayer = true;
             rb.linearVelocity = Vector3.zero;
         }
 
         if (!set_highlight)
         {
             material.color = Color.white;
-            gameObject.GetComponent<Movement>().enabled = true;
+            Movement.FreezePlayer = false;
             pulseTime = 3f;
         }
     }
 
-    void Update()
+    void FixedUpdate()
     {
-        if (is_highlighted)
+        if (is_highlighted && !Pause.IsPaused)
         {
             var ratio = Mathf.Abs(Mathf.Sin(Time.time * 4f));
             material.color = Color.Lerp(Color.white, highlight_color, ratio);
-            pulseTime -= Time.deltaTime;
+            pulseTime -= Time.fixedDeltaTime;
 
             if(pulseTime <= 0.00f)
             {

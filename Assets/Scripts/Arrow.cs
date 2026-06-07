@@ -6,7 +6,7 @@ public class Arrow : MonoBehaviour
     public Transform boat;
     public float offset = 1f;
 
-    void Update()
+    void FixedUpdate()
     {
         transform.localScale = player.transform.localScale;
 

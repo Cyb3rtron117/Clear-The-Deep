@@ -18,13 +18,13 @@ public class CountDown : MonoBehaviour
     void Start()
     {
         countdownText.SetText("3");
-        player.GetComponent<Movement>().enabled = false;
+        Movement.FreezePlayer = true;
     }
 
     // Update is called once per frame
     void FixedUpdate()
     {
-        if (countTime > 0.00f)
+        if (countTime > 0.00f && !Pause.IsPaused)
         {
             countTime -= Time.fixedDeltaTime;
         }
@@ -48,7 +48,7 @@ public class CountDown : MonoBehaviour
             TextForTimer.SetActive(true);
             TextForPause.SetActive(true);
 
-            player.GetComponent<Movement>().enabled = true;            
+            Movement.FreezePlayer = false;
             countdown.SetActive(false);
         }
     }
