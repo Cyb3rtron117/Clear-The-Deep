@@ -51,4 +51,8 @@ public class Hyperlinks : MonoBehaviour
     {
         Application.OpenURL("https://freesound.org/people/noirenex/sounds/159402/");
     }
+    public void KenneyUI()
+    {
+        Application.OpenURL("https://kenney.nl/assets/input-prompts-pixel");
+    }
 }

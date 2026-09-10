@@ -32,6 +32,10 @@ public class UIManager : MonoBehaviour //its easy enough to know whats going on.
     {
         StartCoroutine(LoadNextLevel(4));
     }
+    public void loadTutorialEnd()
+    {
+        StartCoroutine(LoadNextLevel(6));
+    }
 
     public void Exit()
     {

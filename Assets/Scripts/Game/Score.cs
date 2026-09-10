@@ -15,8 +15,10 @@ public class Score : MonoBehaviour
     public GameObject canvasObject;
 
     public GameObject timerSystem;
+    [Header("Tutorial level only")]
     public leveltype _levelType;
-
+    private bool tutorialTriggered = false;
+    public GameObject tutorialTrigger;
     public Score()
     {
 
@@ -26,6 +28,7 @@ public class Score : MonoBehaviour
     void Start()
     {
         string scoreText = _score.ToString(); //converts the player's score to text
+        tutorialTriggered = false;
     }
 
     // Update is called once per frame
@@ -46,13 +49,13 @@ public class Score : MonoBehaviour
                 break;
 
             case leveltype.tutorial:
-                scoreText.SetText("Points: " + _score + "/26\n" + "Barrel count:" + _count + "/23"); //sets the text in the textbox to the players score and scrap count
-                totalScore = _score; //sets that public variable to the player's score
-                totalCount = _count; //sets that public variable to the player's scrap count
+                scoreText.SetText("Points: " + _score + "/26\n" + "Barrel count:" + _count + "/23");
+                totalScore = _score;
+                totalCount = _count;
 
-                if (_count >= 23) //if the player collects 20 barrels, the game ends
+                if (_count >= 23)
                 {
-                    canvasObject.GetComponent<UIManager>().loadLevel();
+                    canvasObject.GetComponent<UIManager>().loadTutorialEnd();
                 }
                 break;
         }
@@ -63,6 +66,11 @@ public class Score : MonoBehaviour
     {
         _score += AddScore;
         _count += barrelAmount;
+        if(_levelType == leveltype.tutorial && !tutorialTriggered)
+        {
+            tutorialTriggered = true;
+            tutorialTrigger.GetComponent<Tutorial>().BarrelCollected();
+        }
     }
 
     
