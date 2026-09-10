@@ -15,6 +15,7 @@ public class Score : MonoBehaviour
     public GameObject canvasObject;
 
     public GameObject timerSystem;
+    public leveltype _levelType;
 
     public Score()
     {
@@ -30,23 +31,31 @@ public class Score : MonoBehaviour
     // Update is called once per frame
     void FixedUpdate()
     {
-        scoreText.SetText("Points: " + _score + "\n" + "Barrel count:" + _count + "/20"); //sets the text in the textbox to the players score and scrap count
-        totalScore = _score; //sets that public variable to the player's score
-        totalCount = _count; //sets that public variable to the player's scrap count
-
-        if (_count >= 20) //if the player collects 20 barrels, the game ends
+        switch (_levelType)
         {
-            if (SceneManager.GetActiveScene().name == "Level")
-            {
-                timerSystem.SetActive(false);
-                canvasObject.GetComponent<UIManager>().loadEnd();
-            }
-            else if(SceneManager.GetActiveScene().name == "Tutorial")
-            {
-                canvasObject.GetComponent<UIManager>().loadLevel();
-            }
-        }
+            case leveltype.regular:
+                scoreText.SetText("Points: " + _score + "\n" + "Barrel count:" + _count + "/20"); //sets the text in the textbox to the players score and scrap count
+                totalScore = _score; //sets that public variable to the player's score
+                totalCount = _count; //sets that public variable to the player's scrap count
 
+                if (_count >= 20) //if the player collects 20 barrels, the game ends
+                {
+                    timerSystem.SetActive(false);
+                    canvasObject.GetComponent<UIManager>().loadEnd();
+                }
+                break;
+
+            case leveltype.tutorial:
+                scoreText.SetText("Points: " + _score + "/26\n" + "Barrel count:" + _count + "/23"); //sets the text in the textbox to the players score and scrap count
+                totalScore = _score; //sets that public variable to the player's score
+                totalCount = _count; //sets that public variable to the player's scrap count
+
+                if (_count >= 23) //if the player collects 20 barrels, the game ends
+                {
+                    canvasObject.GetComponent<UIManager>().loadLevel();
+                }
+                break;
+        }
         
     }
 
@@ -57,4 +66,9 @@ public class Score : MonoBehaviour
     }
 
     
+}
+public enum leveltype
+{
+    regular,
+    tutorial
 }
