@@ -1,9 +1,9 @@
 using UnityEngine;
+using UnityEngine.InputSystem;
 using UnityEngine.UI;
 
 public class Grabbing : MonoBehaviour
 {
-    private PlayerInputSystem playerInputSys;
     public GameObject grabbedObj = null;
     public GameObject holdPos;
     public BoxCollider2D holdCollider;
@@ -15,19 +15,6 @@ public class Grabbing : MonoBehaviour
     [SerializeField] private LayerMask detectLayer;
 
     public Image holdBar; //For the UI
-    void Awake()
-    {
-        playerInputSys = new PlayerInputSystem(); //initialising the input system
-
-    }
-    void OnEnable()
-    {
-        playerInputSys.Enable(); //needed for the input system
-    }
-    void OnDisable()
-    {
-        playerInputSys.Disable(); //needed for the input system
-    }
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -41,12 +28,6 @@ public class Grabbing : MonoBehaviour
     {
 
         holdBar.fillAmount = heldTime / maxHoldTime;
-
-        if (playerInputSys.Player.Grab.WasPressedThisFrame() && grabbedObj == null)
-        {
-            //print("pressed");
-            grabbedObj = GetClosestCollider((detectObj.localScale.x / 2));
-        }
 
         if (grabbedObj != null)
         {
@@ -71,12 +52,22 @@ public class Grabbing : MonoBehaviour
                 }
             }
         }
-        if (playerInputSys.Player.Grab.WasReleasedThisFrame() && grabbedObj != null && !Pause.IsPaused)
+        
+    }
+    public void GrabInput(InputAction.CallbackContext context)
+    {
+        if (context.performed)
         {
-            ReleaseItem(false);
+            grabbedObj = GetClosestCollider((detectObj.localScale.x / 2));
+        }
+        if (context.canceled)
+        {
+            if (grabbedObj != null && !Pause.IsPaused)
+            {
+                ReleaseItem(false);
+            }
         }
     }
-
     public GameObject GetClosestCollider(float radius)
     {
         Collider2D[] colliders = Physics2D.OverlapCircleAll(detectObj.position, radius, detectLayer);

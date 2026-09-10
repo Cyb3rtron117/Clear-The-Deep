@@ -34,6 +34,8 @@ public class Timer : MonoBehaviour
 
             if (totalTime <= 0f) //if the timer is at 0, load the fail screen
             {
+                totalTime = 0;
+                timerText.SetText(totalTime.ToString("00.00") + "s");
                 canvasObject.GetComponent<UIManager>().fail();
             }
         }
