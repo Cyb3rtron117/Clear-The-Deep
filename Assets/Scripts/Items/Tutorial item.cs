@@ -13,8 +13,12 @@ public class Tutorialitem : MonoBehaviour
     {
         Player = GameObject.FindGameObjectWithTag("Player");
     }
+    private void FixedUpdate()
+    {
+        transform.eulerAngles = Vector3.zero;
+    }
 
-     void OnCollisionEnter2D(Collision2D collision)
+    void OnCollisionEnter2D(Collision2D collision)
     {
         if (collision.gameObject.tag == "Boat")
         {
