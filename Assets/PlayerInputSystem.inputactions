@@ -315,6 +315,17 @@
                 },
                 {
                     "name": "",
+                    "id": "06f3c98b-5105-4066-9a98-8e273037dbf3",
+                    "path": "<Keyboard>/ctrl",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": ";Keyboard&Mouse",
+                    "action": "Sprint",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
                     "id": "c7087767-bd7b-4b4f-8398-73d16c50dcf1",
                     "path": "<Gamepad>/leftShoulder",
                     "interactions": "",

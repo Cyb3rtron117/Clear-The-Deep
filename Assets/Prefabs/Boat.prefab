@@ -10,7 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 5425622667682197484}
   - component: {fileID: 4202179622869930053}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: boatSprite
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -34,7 +34,7 @@ Transform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &4202179622869930053
 SpriteRenderer:
-  serializedVersion: 2
+  serializedVersion: 3
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -91,6 +91,7 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+  m_BlendShapeWeights: []
 --- !u!1 &8027088273789337967
 GameObject:
   m_ObjectHideFlags: 0
@@ -105,7 +106,7 @@ GameObject:
   - component: {fileID: 1979875952147826610}
   - component: {fileID: 166574076885001264}
   - component: {fileID: 2126853368175323388}
-  m_Layer: 6
+  m_Layer: 10
   m_Name: Boat
   m_TagString: Boat
   m_Icon: {fileID: 0}
@@ -130,7 +131,7 @@ Transform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &4002593500780056498
 SpriteRenderer:
-  serializedVersion: 2
+  serializedVersion: 3
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -187,6 +188,7 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+  m_BlendShapeWeights: []
 --- !u!61 &7182174326604324377
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -250,6 +252,8 @@ MonoBehaviour:
   scoreText: {fileID: 0}
   canvasObject: {fileID: 0}
   timerSystem: {fileID: 0}
+  _levelType: 0
+  tutorialTrigger: {fileID: 0}
 --- !u!50 &166574076885001264
 Rigidbody2D:
   serializedVersion: 5

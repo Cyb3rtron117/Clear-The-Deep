@@ -17,7 +17,6 @@ public class Score : MonoBehaviour
     public GameObject timerSystem;
     [Header("Tutorial level only")]
     public leveltype _levelType;
-    private bool tutorialTriggered = false;
     public GameObject tutorialTrigger;
     public Score()
     {
@@ -28,7 +27,6 @@ public class Score : MonoBehaviour
     void Start()
     {
         string scoreText = _score.ToString(); //converts the player's score to text
-        tutorialTriggered = false;
     }
 
     // Update is called once per frame
@@ -66,9 +64,8 @@ public class Score : MonoBehaviour
     {
         _score += AddScore;
         _count += barrelAmount;
-        if(_levelType == leveltype.tutorial && !tutorialTriggered)
+        if(_levelType == leveltype.tutorial)
         {
-            tutorialTriggered = true;
             tutorialTrigger.GetComponent<Tutorial>().BarrelCollected();
         }
     }

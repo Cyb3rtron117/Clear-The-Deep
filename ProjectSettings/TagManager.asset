@@ -21,7 +21,7 @@ TagManager:
   - Floor
   - hand
   - Editor
-  - 
+  - Boat
   - 
   - 
   - 
@@ -56,3 +56,4 @@ TagManager:
   m_RenderingLayers:
   - Default
   - Layer 1
+  m_MigratedRenderPipelines: []
