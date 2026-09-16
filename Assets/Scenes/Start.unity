@@ -391,7 +391,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76c392e42b5098c458856cdf6ecaaaa1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_FirstSelected: {fileID: 803351530}
+  m_FirstSelected: {fileID: 1244359861}
   m_sendNavigationEvents: 1
   m_DragThreshold: 10
 --- !u!4 &37389026
@@ -8048,7 +8048,7 @@ Tilemap:
       - {fileID: -721054688, guid: 1e5b8a56d6ab6fa4e93d9a12274a7c76, type: 3}
       - {fileID: 1949367607, guid: 1e5b8a56d6ab6fa4e93d9a12274a7c76, type: 3}
       - {fileID: -725690066, guid: 1e5b8a56d6ab6fa4e93d9a12274a7c76, type: 3}
-      m_AnimationSpeed: 5.0000005
+      m_AnimationSpeed: 5
       m_AnimationTimeOffset: 0
       m_Flags: 0
   - first: {x: 7, y: -4, z: 0}
@@ -8078,7 +8078,7 @@ Tilemap:
       - {fileID: -721054688, guid: 1e5b8a56d6ab6fa4e93d9a12274a7c76, type: 3}
       - {fileID: 1949367607, guid: 1e5b8a56d6ab6fa4e93d9a12274a7c76, type: 3}
       - {fileID: -725690066, guid: 1e5b8a56d6ab6fa4e93d9a12274a7c76, type: 3}
-      m_AnimationSpeed: 5
+      m_AnimationSpeed: 5.0000005
       m_AnimationTimeOffset: 0
       m_Flags: 0
   - first: {x: -9, y: -2, z: 0}
@@ -8198,7 +8198,7 @@ Tilemap:
       - {fileID: -603940463, guid: 1e5b8a56d6ab6fa4e93d9a12274a7c76, type: 3}
       - {fileID: 1307456546, guid: 1e5b8a56d6ab6fa4e93d9a12274a7c76, type: 3}
       - {fileID: 172691088, guid: 1e5b8a56d6ab6fa4e93d9a12274a7c76, type: 3}
-      m_AnimationSpeed: 5.0000005
+      m_AnimationSpeed: 5
       m_AnimationTimeOffset: 0
       m_Flags: 0
   - first: {x: -1, y: -2, z: 0}
@@ -8498,7 +8498,7 @@ Tilemap:
       - {fileID: -2007831178, guid: 1e5b8a56d6ab6fa4e93d9a12274a7c76, type: 3}
       - {fileID: 1257421400, guid: 1e5b8a56d6ab6fa4e93d9a12274a7c76, type: 3}
       - {fileID: 1451719445, guid: 1e5b8a56d6ab6fa4e93d9a12274a7c76, type: 3}
-      m_AnimationSpeed: 5
+      m_AnimationSpeed: 5.0000005
       m_AnimationTimeOffset: 0
       m_Flags: 0
   - first: {x: 1, y: 0, z: 0}
@@ -8738,7 +8738,7 @@ Tilemap:
       - {fileID: -1141027423, guid: 1e5b8a56d6ab6fa4e93d9a12274a7c76, type: 3}
       - {fileID: -1732223252, guid: 1e5b8a56d6ab6fa4e93d9a12274a7c76, type: 3}
       - {fileID: 1453287909, guid: 1e5b8a56d6ab6fa4e93d9a12274a7c76, type: 3}
-      m_AnimationSpeed: 10.000001
+      m_AnimationSpeed: 10
       m_AnimationTimeOffset: 0
       m_Flags: 0
   - first: {x: -1, y: 2, z: 0}
@@ -12196,7 +12196,7 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 0}
+      - m_Target: {fileID: 1423118422}
         m_TargetAssemblyTypeName: UIManager, Assembly-CSharp
         m_MethodName: Exit
         m_Mode: 1
