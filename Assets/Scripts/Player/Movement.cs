@@ -63,9 +63,10 @@ public class Movement : MonoBehaviour
         {
             if (!Pause.IsPaused && !FreezePlayer)
             {
-                if (!bubbles.isPlaying)
+                if(bubbles.emission.rateOverTime.constant != 20)
                 {
-                    bubbles.Play();
+                    var bubbleEmission = bubbles.emission;
+                    bubbleEmission.rateOverTime = 20;
                 }
                 if (playerInput.x < 0)
                 {
@@ -79,9 +80,10 @@ public class Movement : MonoBehaviour
         }
         else
         {
-            if (bubbles.isPlaying)
+            if (bubbles.emission.rateOverTime.constant == 20)
             {
-                bubbles.Stop();
+                var bubbleEmission = bubbles.emission;
+                bubbleEmission.rateOverTime = 0;
             }
             rb.linearVelocity = Vector2.zero;
         }
