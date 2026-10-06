@@ -5,7 +5,6 @@ public class Mines : MonoBehaviour
     public Animator anim;
     public GameObject Boat;
     public GameObject chains;
-    public AudioSource explodeSound;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -17,7 +16,8 @@ public class Mines : MonoBehaviour
     private void OnCollisionEnter2D(Collision2D collision)
     {
         if((collision.gameObject.tag == "scrap") || (collision.gameObject.tag == "ultimateScrap"))
-        {            
+        {    
+            //Any item that isnt a tutorial item, kill it, and kill itself
             if (collision.gameObject.tag == "scrap")
             {
                 Boat.GetComponent<Spawner>().Spawn();
@@ -34,12 +34,11 @@ public class Mines : MonoBehaviour
             anim.SetInteger("explosionNum", which);
             anim.SetBool("shouldExplode", true);
             
-            //Plays exploding sound
-            explodeSound.Play();
 
         }
         if(collision.gameObject.tag == "Player")
         {
+            //Stun the player, kill itself
             collision.gameObject.GetComponent<PulseEffect>().setHighlight(true);
 
             gameObject.GetComponent<CircleCollider2D>().enabled = false;
@@ -51,12 +50,11 @@ public class Mines : MonoBehaviour
             anim.SetInteger("explosionNum", which);
             anim.SetBool("shouldExplode", true);
 
-            //Plays exploding sound
-            explodeSound.Play();
         }
 
         if(collision.gameObject.tag == "tutorialItem")
         {
+            //Kill itself
             gameObject.GetComponent<CircleCollider2D>().enabled = false;
             gameObject.GetComponent<SpriteRenderer>().enabled = false;
             chains.SetActive(false);
@@ -66,8 +64,6 @@ public class Mines : MonoBehaviour
             anim.SetInteger("explosionNum", which);
             anim.SetBool("shouldExplode", true);
 
-            //Plays exploding sound
-            explodeSound.Play();
         }
     }
 
