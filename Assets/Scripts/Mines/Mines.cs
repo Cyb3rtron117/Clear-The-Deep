@@ -34,6 +34,7 @@ public class Mines : MonoBehaviour
             anim.SetInteger("explosionNum", which);
             anim.SetBool("shouldExplode", true);
             
+            //Plays exploding sound
             explodeSound.Play();
 
         }
@@ -50,6 +51,7 @@ public class Mines : MonoBehaviour
             anim.SetInteger("explosionNum", which);
             anim.SetBool("shouldExplode", true);
 
+            //Plays exploding sound
             explodeSound.Play();
         }
 
@@ -64,6 +66,7 @@ public class Mines : MonoBehaviour
             anim.SetInteger("explosionNum", which);
             anim.SetBool("shouldExplode", true);
 
+            //Plays exploding sound
             explodeSound.Play();
         }
     }

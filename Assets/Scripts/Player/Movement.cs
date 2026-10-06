@@ -63,11 +63,13 @@ public class Movement : MonoBehaviour
         {
             if (!Pause.IsPaused && !FreezePlayer)
             {
+                //Particle system
                 if(bubbles.emission.rateOverTime.constant != 20)
                 {
                     var bubbleEmission = bubbles.emission;
                     bubbleEmission.rateOverTime = 20;
                 }
+                //Rotation
                 if (playerInput.x < 0)
                 {
                     transform.rotation = Quaternion.Euler(0f, 180f, 0f); //rotates the player left or right based on input
@@ -80,6 +82,7 @@ public class Movement : MonoBehaviour
         }
         else
         {
+            //Particle system
             if (bubbles.emission.rateOverTime.constant == 20)
             {
                 var bubbleEmission = bubbles.emission;
